@@ -1,1 +1,1 @@
-Welcome to the gtfs-feed-archive wiki!
+Specification [here](https://github.com/ed-g/gtfs-feed-archive/wiki/Specification-for-GTFS-Feed-Archive-Tool)
