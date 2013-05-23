@@ -20,7 +20,7 @@
  zone. Additional columns may be added later however existing columns
  will be preserved. For instance,
 
- ===> last-updates.csv <===
+ ===> last-updates.csv <===  
  zip_file_name,most_recent_update  
  a.zip,"2013-03-17T12:13:14 UTC"  
  b.zip,"2013-02-14T11:12:13 UTC"  
