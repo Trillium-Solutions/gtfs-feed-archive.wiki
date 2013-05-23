@@ -52,6 +52,14 @@
  http://gtfs-archive-server/full/Oregon-GTFS-feeds-2013-04-16.zip" and
  then starting a download when the status becomes 200.
 
+## Input format (prosposed)
+
+The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric feed_name that is easy for computers to handle, a human-readable feed_description, and a link to the transit agency gtfz.zip file.
+
+feed_name,feed_description,gtfs_zip_url  
+trimet,"Tri-Met: Portland Metro","http://developer.trimet.org/schedule/gtfs.zip"  
+cherritos,"Cherriots, Salem-Kaiser","http://www.cherriots.org/developer/gtfs.zip"  
+
 ## Command-line tool
 
  For advanced users, the application supports a simple command
