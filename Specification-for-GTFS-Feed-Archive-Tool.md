@@ -56,11 +56,11 @@
 
 The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric (no spaces, but underscores are OK) feed_name that is easy for computers to handle, a human-readable feed_description, and a link to the transit agency gtfz.zip file. The feed_name must be globally unique among all users and all CSV input files and not change between updates to the input CSV file.
 
-For this reason it is probably a bad idea to use transit agency name acronyms as the feed_name, since many agencies will share the same acronym and their feeds could easily get confused. Instead use the full name, for instance "benton_county_or" and "basin_transit_service_klamath_falls" instead of "bc" or "bts".
+For this reason it is probably a bad idea to use transit agency name acronyms as the feed_name, since many agencies will share the same acronym and their feeds could easily get confused. Instead use a full name, for instance "benton_county_or" and "basin_transit_service_klamath_falls" instead of "bc" or "bts".
 
 feed_name,feed_description,gtfs_zip_url  
-trimet,"Tri-Met: Portland Metro","http://developer.trimet.org/schedule/gtfs.zip"  
-cherritos,"Cherriots, Salem-Kaiser","http://www.cherriots.org/developer/gtfs.zip"  
+trimet_portland,"Tri-Met: Portland Oregon Metro","http://developer.trimet.org/schedule/gtfs.zip"  
+cherriots_salem_kaiser,"Cherriots, Salem-Kaiser Oregon","http://www.cherriots.org/developer/gtfs.zip"  
 
 ## Command-line tool
 
