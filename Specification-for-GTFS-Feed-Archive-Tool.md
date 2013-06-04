@@ -54,7 +54,7 @@
 
 ## Input format (prosposed)
 
-The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric (no spaces, but underscores are OK) feed_name that is easy for computers to handle, a human-readable feed_description, and a link to the transit agency gtfz.zip file. The feed_name must be globally unique among all users and all CSV input files and not change between updates to the input CSV file.
+The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric (no spaces, but underscores and minus sign are OK) feed_name that is easy for computers to handle, a human-readable feed_description, and a link to the transit agency gtfz.zip file. The feed_name must be globally unique among all users and all CSV input files and not change between updates to the input CSV file.
 
 For this reason it is probably a bad idea to use transit agency name acronyms as the feed_name, since many agencies will share the same acronym and their feeds could easily get confused. Instead use a full name, for instance "benton_county_or" and "basin_transit_service_klamath_falls" instead of "bc" or "bts".
 
