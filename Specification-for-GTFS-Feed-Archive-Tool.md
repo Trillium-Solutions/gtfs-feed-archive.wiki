@@ -22,8 +22,8 @@
 
  ===> last-updates.csv <===  
  zip_file_name,most_recent_update,feed_name,historical_download_url
- a.zip,"2013-03-17T12:13:14 UTC",a,http://example.com/A.zip
- b.zip,"2013-02-14T11:12:13 UTC",b,http://example.com/B.zip
+ a.zip,"2013-03-17T12:13:14Z",a,http://example.com/A.zip
+ b.zip,"2013-02-14T11:12:13Z",b,http://example.com/B.zip
 
 
 ## Requesting archives
