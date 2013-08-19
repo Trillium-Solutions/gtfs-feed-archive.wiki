@@ -15,15 +15,15 @@
  also a meta information file "last-updates.csv".
 
  last-updates.csv will have a header, then a row listing each GTFS zip
- file, with one column giving the zip file names and another column
- giving the most recent update time for that file, in UTC time
- zone. Additional columns may be added later however existing columns
+ file, with one column giving the zip file names, another column
+ giving the most recent update time for that file (in UTC time
+ zone), a column with a unique feed name, and a column with the URL where the feed was downloaded (which may or may not be an active URL for future downloads, hence the name historical_download_url). Additional columns may be added later however existing columns
  will be preserved. For instance,
 
  ===> last-updates.csv <===  
- zip_file_name,most_recent_update  
- a.zip,"2013-03-17T12:13:14 UTC"  
- b.zip,"2013-02-14T11:12:13 UTC"  
+ zip_file_name,most_recent_update,feed_name,historical_download_url
+ a.zip,"2013-03-17T12:13:14 UTC",a,http://example.com/A.zip
+ b.zip,"2013-02-14T11:12:13 UTC",b,http://example.com/B.zip
 
 
 ## Requesting archives
