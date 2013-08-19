@@ -20,10 +20,10 @@
  zone), a column with a unique feed name, and a column with the URL where the feed was downloaded (which may or may not be an active URL for future downloads, hence the name historical_download_url). Additional columns may be added later however existing columns
  will be preserved. For instance,
 
- ===> last-updates.csv <===  
- zip_file_name,most_recent_update,feed_name,historical_download_url
- a.zip,"2013-03-17T12:13:14Z",a,http://example.com/A.zip
- b.zip,"2013-02-14T11:12:13Z",b,http://example.com/B.zip
+    ===> last-updates.csv <===  
+    zip_file_name,most_recent_update,feed_name,historical_download_url
+    a.zip,"2013-03-17T12:13:14Z",a,http://example.com/A.zip
+    b.zip,"2013-02-14T11:12:13Z",b,http://example.com/B.zip
 
 
 ## Requesting archives
@@ -58,9 +58,9 @@ The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric (no 
 
 For this reason it is probably a bad idea to use transit agency name acronyms as the feed_name, since many agencies will share the same acronym and their feeds could easily get confused. Instead use a full name, for instance "benton_county_or" and "basin_transit_service_klamath_falls" instead of "bc" or "bts".
 
-feed_name,feed_description,gtfs_zip_url  
-trimet_portland,"Tri-Met: Portland Oregon Metro","http://developer.trimet.org/schedule/gtfs.zip"  
-cherriots_salem_kaiser,"Cherriots, Salem-Kaiser Oregon","http://www.cherriots.org/developer/gtfs.zip"  
+    feed_name,feed_description,gtfs_zip_url  
+    trimet_portland,"Tri-Met: Portland Oregon Metro","http://developer.trimet.org/schedule/gtfs.zip"  
+    cherriots_salem_kaiser,"Cherriots, Salem-Kaiser Oregon","http://www.cherriots.org/developer/gtfs.zip"  
 
 ## Command-line tool
 
