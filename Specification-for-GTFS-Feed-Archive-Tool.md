@@ -52,7 +52,7 @@
  http://gtfs-archive-server/full/Oregon-GTFS-feeds-2013-04-16.zip" and
  then starting a download when the status becomes 200.
 
-## Input format (prosposed)
+## Input format
 
 The input CSV file contains a list of GTFS feeds. Each has an alpha-numeric (no spaces, but underscores and minus sign are OK) feed_name that is easy for computers to handle, a human-readable feed_description, and a link to the transit agency gtfz.zip file. The feed_name must be globally unique among all users and all CSV input files and not change between updates to the input CSV file.
 
