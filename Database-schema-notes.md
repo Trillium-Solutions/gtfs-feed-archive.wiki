@@ -47,5 +47,5 @@ create table download_status
 , download_hostname text      -- From which gtfs-archive host is the download happening?
 , file_name                   -- What's the Unix path to the file name we're downloading to?
 , status text                 -- IN ('started', 'finished', 'error', ...)
-)
+);
 ```
